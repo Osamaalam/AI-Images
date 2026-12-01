@@ -1,4 +1,4 @@
-Updated: 2026-11-29
+Updated: 2026-12-01
 
 ## Introduction to Master Imagery
 
